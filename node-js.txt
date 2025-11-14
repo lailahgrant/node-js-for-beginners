@@ -1,0 +1,1 @@
+Node js is an opensource cross platform runtime environment for executing JavaScript code. Node js is used to build back-end services aka APIs(Application Programming Interfaces). APIs power client applications like a web app, mobile app. Node builds highly scalable, data intensive and real time backend apps or services that power client apps.
