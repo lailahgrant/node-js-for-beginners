@@ -28,10 +28,41 @@
 
 ##  <br /> <a name="What-is-Node">✨ What is Node?</a>
 
-- [x] Node js is an opensource cross platform runtime environment for executing JavaScript code.
+- [x] Node js is an opensource cross platform `**runtime environment**` for executing JavaScript code.
 - [x] Node js is used to build back-end services aka APIs(Application Programming Interfaces).
-- [x] APIs power client applications like a web app, mobile app.
+  - [x] APIs power client applications like a web app, mobile app.
 - [x] Node builds highly scalable, data intensive and real time backend apps or services that power client apps.
 
-##  <br /> <a name="compile-C++-program">⚙️ How to Compile C++ programs</a>
+### Why Node?
+
+- [x] Great for prototyping and agile development
+- [x] For building superfast and highly scalable applications
+- [x] JavaScript everywhere.
+- [x] Builds cleaner and more consistent codebase.
+- [x] Large ecosystem of opensource libraries
+
+##  <br /> <a name="Node-Architecture">⚙️ Node Architecture</a>
+
+- [x] Node is a **runtime environment** for executing JavaScript code.
+
+What does **runtime environment** mean?
+
+- Browsers provide **runtime environment** to run JS code like Google - V8, Edge - Chakra, Mozilla - Spider Monkey.
+- Node came from a combination of `Chrome V8` engine + C++ application to make a `Node.exe` 
+- **Ryan Dahl** got Google's V8 engine(fastest JS engine) & embedded it insode a `C++` program = `Node.exe`.
+- [x] Node is a program that includes a V8 JS engine and some additional modules that give capabilities not vailable inside browsers.
+- [ ] **Node is NOT a programming language nor a framework**.
+
+
+##  <br /> <a name="How-Node-Works">🔋 How Node Works</a>
+
+- [x] Node applications are highly scalable & this is because of the `non-blocking / **ASYNCHRONOUS**` Of Node.
+- [ ] Node applications are **`single threaded`** when performing calculations to serve one client; other clients have to **WAIT** & that's why Node shouldn't be used for `**CPU-intensive apps**` & Node should only be used for `data intensive and real time backend apps`.
+- [ ] Node applications are **asynchronous** by default.
+- [ ] Node is ideal for **I/O-intensive** apps.
+
+> Node should `**NOT**` be used for `**CPU-intensive apps**` like:-
+> 
+> - Video encoding
+> - Image manipulation service
 
